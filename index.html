@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CEMS MediAR-3D — Web-Based Augmented Reality for Healthcare</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="CEMS MediAR-3D — Web-Based Augmented Reality for Healthcare. Interactive 3D Anatomy and Pathophysiology AI Tutor developed by R. Akhil." />
+    <!--
+      Inline, and before anything else loads. The white flash at startup is the
+      webview painting the document's default background in the window between
+      the window opening and the CSS bundle arriving — so the cure has to be in
+      the first bytes of the document, not in a stylesheet it has to fetch.
+      Matches the viewport's own clear colour, so there is no seam either.
+    -->
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #0b1220;
+      }
+      html.ar-mode-active,
+      body.ar-mode-active,
+      body.ar-mode-active #root {
+        background-color: transparent !important;
+        background: transparent !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="ar-overlay-root" class="pointer-events-none fixed inset-0 z-[9999] overflow-hidden bg-transparent"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

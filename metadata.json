@@ -1,0 +1,6 @@
+{
+  "name": "CEMS MediAR-3D",
+  "description": "CEMS MediAR-3D — Web-Based Augmented Reality for Healthcare. Interactive 3D Anatomy and Pathophysiology AI Tutor developed by R. Akhil.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

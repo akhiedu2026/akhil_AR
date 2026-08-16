@@ -1,0 +1,12 @@
+.gcloudignore
+.dockerignore
+.git/
+.gitignore
+.github/
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+*.log
+
