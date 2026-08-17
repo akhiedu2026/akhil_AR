@@ -1,0 +1,6 @@
+{
+  "name": "CEMS MediAR-3D",
+  "install": "npm ci",
+  "start": "npm run dev",
+  "ports": [3000]
+}
